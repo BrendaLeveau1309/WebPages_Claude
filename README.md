@@ -1,6 +1,6 @@
 # 🚀 My Projects
 
-Welcome to my projects repository! This repository brings together different projects developed as part of my learning journey and personal practice in software development.
+Welcome to my projects repository! This repository brings together different projects developed as part of my learning journey and personal practice in software development, using Claude as an AI-powered development assistant.
 
 Each project is organized in its own folder and includes its corresponding source code, documentation, and resources.
 
