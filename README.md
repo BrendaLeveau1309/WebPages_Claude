@@ -10,7 +10,7 @@ Each project is organized in its own folder and includes its corresponding sourc
 |---|---|---|
 | [Street Burguers](./street-burguers/) | Interactive website for a street-food burger restaurant (Scroll-driven storytelling) | HTML, CSS, JavaScript |
 
-##💡 About
+## 💡 About
 
 This repository will continue to grow as I develop new projects, explore technologies, and strengthen my software development skills.
 
